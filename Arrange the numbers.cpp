@@ -6,18 +6,18 @@ int main() {
 
 	int variable1{}, variable2{}, variable3{};
 
-	std::cout << "Ââåäèòå ïåğâîå ÷èñëî: ";
+	std::cout << "Ğ’Ğ²ĞµĞ´Ğ¸Ñ‚Ğµ Ğ¿ĞµÑ€Ğ²Ğ¾Ğµ Ñ‡Ğ¸ÑĞ»Ğ¾: ";
 	std::cin >> variable1;
-	std::cout << "Ââåäèòå âòîğîå ÷èñëî: ";
+	std::cout << "Ğ’Ğ²ĞµĞ´Ğ¸Ñ‚Ğµ Ğ²Ñ‚Ğ¾Ñ€Ğ¾Ğµ Ñ‡Ğ¸ÑĞ»Ğ¾: ";
 	std::cin >> variable2;
-	std::cout << "Ââåäèòå òğåòüå ÷èñëî: ";
+	std::cout << "Ğ’Ğ²ĞµĞ´Ğ¸Ñ‚Ğµ Ñ‚Ñ€ĞµÑ‚ÑŒĞµ Ñ‡Ğ¸ÑĞ»Ğ¾: ";
 	std::cin >> variable3;
 
 	int max = variable1 > variable2 ? (variable1 > variable3 ? variable1 : variable3) : (variable2 > variable3 ? variable2 : variable3);
 	int min = variable1 < variable2 ? (variable1 < variable3 ? variable1 : variable3) : (variable2 < variable3 ? variable2 : variable3);
 	int average = (max != variable1 && min != variable1) ? variable1 : ((max != variable2 && min != variable2) ? variable2 : variable3);
 	
-	std::cout << std::endl << "Ğåçóëüòàò: " << max << " " << average << " " << min << std::endl;
+	std::cout << std::endl << "Ğ ĞµĞ·ÑƒĞ»ÑŒÑ‚Ğ°Ñ‚: " << max << " " << average << " " << min << std::endl;
 
 	return EXIT_SUCCESS;
 }
